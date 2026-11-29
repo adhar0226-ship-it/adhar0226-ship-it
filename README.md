@@ -12,6 +12,10 @@
 </a>
 </div><br>
 
+<div align="center">
+A perfectionist with an engineer's mind.<br>I'm a person with big dreams, and I treat every dream as a project - achieved brick by brick, no shortcuts. I may not be the most naturally talented person in the room, but I have the rare ability to make the talented ones work for me. That, paired with my never-satisfied-with-average mindset, keeps me pushing.<br><br>I understand human management and power generation deeply - knowing how to lead people and channel energy toward outcomes. Combined with strong willpower, almost anything I set my mind to becomes reality.<br><br>I'm endlessly curious. The hunger to learn new things keeps me awake at night in the best way possible, and I love integrating AI into every line of work to move faster and smarter than the average person.
+</div><br>
+
 ```python
 class Builder:
     name = "Abhigyan DHar"
@@ -25,10 +29,6 @@ class Builder:
 
     philosophy = "Understand the problem. Build the solution. Learn from the result."
 ```
-
-A perfectionist with an engineer's mind.<br>I'm a person with big dreams, and I treat every dream as a project - achieved brick by brick, no shortcuts. I may not be the most naturally talented person in the room, but I have the rare ability to make the talented ones work for me. That, paired with my never-satisfied-with-average mindset, keeps me pushing.<br><br>I understand human management and power generation deeply - knowing how to lead people and channel energy toward outcomes. Combined with strong willpower, almost anything I set my mind to becomes reality.<br><br>I'm endlessly curious. The hunger to learn new things keeps me awake at night in the best way possible, and I love integrating AI into every line of work to move faster and smarter than the average person.
-
-
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhigyan-dhar-b37068423/) 
