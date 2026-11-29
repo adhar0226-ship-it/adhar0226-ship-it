@@ -108,7 +108,6 @@ Exploring what it takes to build and eventually own an image generation and edit
 </tr>
 </table>
 
-<div align="center">
 
 ## `learning_log`
 
@@ -124,7 +123,7 @@ I'm building my foundation deliberately, then applying it through projects.
 - I like taking an idea apart before trying to build it.
 - I believe a good project should demonstrate understanding, not just tool usage.
 - I'm always looking for the next useful thing to learn or create.
-</div>
+
 
 
 
